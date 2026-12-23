@@ -1,0 +1,877 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>楠衣橱视频_穿搭灵感短视频_四季衣橱搭配指南</title>
+<meta name="description" content="楠衣橱视频专注分享实用穿搭灵感与四季衣橱管理方法，涵盖通勤搭配、配色技巧、单品推荐与日常造型解析，让你用有限的衣服穿出更多可能。">
+<meta name="keywords" content="楠衣橱视频,穿搭灵感短视频,四季衣橱搭配,通勤穿搭教程,衣橱管理">
+<meta name="theme-color" content="#2f5d62">
+<link rel="canonical" href="https://www.nanyichu-video.com/">
+<meta property="og:title" content="楠衣橱视频_穿搭灵感短视频_四季衣橱搭配指南">
+<meta property="og:description" content="楠衣橱视频专注分享实用穿搭灵感与四季衣橱管理方法，让有限的衣服穿出更多可能。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5d62;
+  --brand-deep:#1f4145;
+  --brand-light:#e6f0f0;
+  --accent:#d99a6c;
+  --accent-soft:#f8ebde;
+  --ink:#1d262b;
+  --muted:#5a6a72;
+  --line:#d9e3e4;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,65,69,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,3vw,2rem);}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip-link:focus{left:1rem;top:1rem;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:4.2rem;flex-wrap:wrap;}
+.logo{
+  font-size:clamp(1.1rem,1rem + .5vw,1.45rem);
+  font-weight:800;color:var(--brand-deep);letter-spacing:.02em;
+  display:flex;align-items:center;gap:.5rem;text-decoration:none;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:.65rem;flex:none;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  color:#fff;font-size:.95rem;display:grid;place-items:center;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:.7rem;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.15rem;align-items:center;margin-left:auto;flex-wrap:wrap;}
+.nav a{
+  padding:.5rem .8rem;border-radius:.6rem;color:var(--muted);font-weight:600;font-size:.93rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-light);color:var(--brand-deep);text-decoration:none;}
+.nav a.is-active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(217,154,108,.22),transparent 42%),
+    radial-gradient(circle at 88% 82%,rgba(47,93,98,.24),transparent 46%),
+    linear-gradient(160deg,#ffffff,#eef5f5);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);
+  align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.7rem,1.3rem + 2.2vw,2.85rem);
+  line-height:1.28;margin:.35rem 0 1rem;color:var(--brand-deep);letter-spacing:.01em;
+}
+.hero p{color:var(--muted);margin:0 0 1.4rem;max-width:34em;}
+.badge{
+  display:inline-block;background:var(--accent-soft);color:#8a5a2f;
+  border-radius:999px;padding:.3rem .9rem;font-size:.82rem;font-weight:700;letter-spacing:.04em;
+}
+.btn-row{display:flex;gap:.75rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,93,98,.26);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-media{position:relative;}
+.hero-media figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-card{
+  position:absolute;bottom:-1.1rem;left:-.6rem;background:#fff;border-radius:14px;
+  padding:.8rem 1.05rem;box-shadow:var(--shadow);border:1px solid var(--line);max-width:78%;
+}
+.hero-card strong{display:block;color:var(--brand-deep);font-size:.95rem;}
+.hero-card span{font-size:.8rem;color:var(--muted);}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2.2rem 0 1rem;}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.3rem,1.1rem + .8vw,1.9rem);color:var(--brand);}
+.stat span{font-size:.84rem;color:var(--muted);}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,3.6rem) 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,1.15rem + 1vw,2rem);color:var(--brand-deep);margin:.2rem 0 .6rem;line-height:1.35;
+}
+.section-head p{color:var(--muted);margin:0;}
+.eyebrow{font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem;}
+.filter-bar input[type="search"]{
+  flex:1 1 14rem;min-width:0;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,93,98,.14);}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.result-hint{font-size:.85rem;color:var(--muted);margin:0 0 1.1rem;}
+
+/* video grid */
+.video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.4rem;}
+.video-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;cursor:pointer;
+}
+.video-card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(31,65,69,.16);}
+.video-card:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.thumb{position:relative;overflow:hidden;background:var(--brand-light);}
+.thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease;}
+.video-card:hover .thumb img{transform:scale(1.05);}
+.thumb .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,65,69,.86);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.03em;
+}
+.thumb .duration{
+  position:absolute;bottom:.7rem;right:.7rem;background:rgba(255,255,255,.92);color:var(--brand-deep);
+  font-size:.74rem;font-weight:700;padding:.18rem .55rem;border-radius:.4rem;
+}
+.video-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.video-body h3{margin:0;font-size:1.02rem;line-height:1.5;color:var(--brand-deep);}
+.video-body p{margin:0;font-size:.88rem;color:var(--muted);}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;font-weight:700;cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.liked{background:#fde7e7;border-color:#e89393;color:#a83232;}
+.mini-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a5a2f;}
+.mini-btn.copy{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);}
+.empty-hint{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* about / feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem;}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:.85rem 1rem;font-size:.93rem;color:var(--muted);
+  transition:border-color .2s,transform .2s;
+}
+.feature-list li:hover{border-left-color:var(--brand);transform:translateX(4px);}
+.feature-list strong{color:var(--brand-deep);}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.2rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;
+  box-shadow:var(--shadow);position:relative;transition:transform .22s;
+}
+.step:hover{transform:translateY(-4px);}
+.step .num{
+  width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:800;margin-bottom:.8rem;
+}
+.step h3{margin:0 0 .45rem;font-size:1.05rem;color:var(--brand-deep);}
+.step p{margin:0;font-size:.9rem;color:var(--muted);}
+
+/* article */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.4rem,3.5vw,2.4rem);box-shadow:var(--shadow);
+}
+.article h2{margin-top:0;font-size:clamp(1.3rem,1.1rem + .9vw,1.8rem);color:var(--brand-deep);}
+.article h3{font-size:1.05rem;color:var(--brand);margin:1.7rem 0 .5rem;}
+.article p{color:var(--muted);margin:0 0 1rem;}
+.article blockquote{
+  margin:1.2rem 0;padding:1rem 1.2rem;background:var(--brand-light);border-left:4px solid var(--brand);
+  border-radius:0 12px 12px 0;color:var(--brand-deep);font-size:.94rem;
+}
+.article-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem;padding-top:1.1rem;border-top:1px dashed var(--line);}
+
+/* faq */
+.faq-list{display:grid;gap:.85rem;}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.15rem;
+  box-shadow:0 2px 10px rgba(31,65,69,.05);transition:border-color .2s;
+}
+details.faq[open]{border-color:var(--brand);}
+details.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.98rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{
+  content:"＋";color:var(--accent);font-weight:800;font-size:1.05rem;transition:transform .2s;flex:none;
+}
+details.faq[open] summary::after{content:"－";transform:rotate(0deg);}
+details.faq p{margin:.7rem 0 0;color:var(--muted);font-size:.92rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+}
+.cta h2{margin:.2rem 0 .6rem;color:#fff;font-size:clamp(1.3rem,1.1rem + 1vw,1.9rem);}
+.cta p{margin:0;color:rgba(255,255,255,.86);font-size:.94rem;}
+.cta .btn-ghost{background:var(--accent);color:#33210f;border-color:transparent;}
+.cta .btn-ghost:hover{background:#e8ac80;}
+
+/* footer */
+.site-footer{background:#16302f;color:#c9d8d8;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em;}
+.site-footer p{font-size:.86rem;color:#9fb6b6;margin:0 0 .6rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer a{color:#c9d8d8;font-size:.87rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8ba3a3;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,65,69,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* dialog */
+dialog{
+  border:none;border-radius:18px;padding:0;max-width:min(32rem,92vw);width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);color:var(--ink);
+}
+dialog::backdrop{background:rgba(22,48,47,.55);backdrop-filter:blur(3px);}
+.dialog-inner{padding:1.5rem 1.6rem 1.7rem;}
+.dialog-inner h3{margin:.1rem 0 .5rem;color:var(--brand-deep);font-size:1.15rem;}
+.dialog-inner p{margin:0 0 .9rem;color:var(--muted);font-size:.9rem;}
+.dialog-inner textarea,.dialog-inner input[type="text"]{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);resize:vertical;
+}
+.dialog-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;}
+  .hero-media{order:-1;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.4rem;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+    padding:.4rem 0 .9rem;margin-left:0;border-top:1px solid var(--line);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .8rem;}
+  .hero-card{position:static;margin-top:-2rem;max-width:100%;margin-left:1rem;margin-right:1rem;}
+  .video-grid{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;text-align:left;}
+  .footer-grid{grid-template-columns:1fr;}
+  .section-head{margin-bottom:1.3rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"楠衣橱视频",
+  "url":"https://www.nanyichu-video.com/",
+  "description":"楠衣橱视频专注分享实用穿搭灵感与四季衣橱管理方法，涵盖通勤搭配、配色技巧、单品推荐与日常造型解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"楠衣橱视频",
+    "logo":"https://www.nanyichu-video.com/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">楠</span>
+      楠衣橱视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 栏目</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#videos" class="is-active">视频库</a>
+      <a href="#concept">衣橱理念</a>
+      <a href="#method">搭配方法</a>
+      <a href="#journal">搭配手记</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">四季衣橱 · 实用穿搭短视频</span>
+        <h1>楠衣橱视频：用有限的衣服，拍出无限种日常造型</h1>
+        <p>楠衣橱视频是一档以真实生活为底色的穿搭灵感栏目。我们不追逐夸张的爆款，而是把每一件常穿的单品讲清楚：它好在哪、怎么搭、为什么适合你。从早八通勤到周末市集，从初秋叠穿到冬季保暖，每一支短视频都对应一个能立刻照做的搭配方案。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#videos">浏览最新视频</a>
+          <a class="btn btn-ghost" href="#method">学习搭配方法</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80" alt="楠衣橱视频拍摄现场：整齐悬挂的四季基础款衣物与搭配记录本">
+        </figure>
+        <div class="hero-card">
+          <strong>本周更新：通勤三件套的七种变化</strong>
+          <span>时长 4 分 12 秒 · 已收藏 2,806 次</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>320+</b><span>原创穿搭短视频</span></div>
+      <div class="stat"><b>48种</b><span>衣橱搭配组合逻辑</span></div>
+      <div class="stat"><b>126期</b><span>四季衣橱管理实录</span></div>
+      <div class="stat"><b>4.9分</b><span>观众实用度评分</span></div>
+    </div>
+  </div>
+
+  <section id="videos">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Videos</span>
+        <h2>楠衣橱视频 · 最近更新的搭配灵感</h2>
+        <p>按场景、季节与单品筛选，找到今天就能用的造型方案。每一支视频都标注了适用身材、所需单品与替换建议。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="videoSearch" style="position:absolute;left:-9999px;">搜索楠衣橱视频</label>
+        <input type="search" id="videoSearch" placeholder="搜索搭配场景、单品或季节，例如“通勤”“叠穿”">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="通勤" aria-pressed="false">通勤</button>
+        <button class="chip" data-filter="通勤" aria-pressed="false" style="display:none">隐藏</button>
+        <button class="chip" data-filter="日常" aria-pressed="false">日常</button>
+        <button class="chip" data-filter="季节" aria-pressed="false">季节</button>
+        <button class="chip" data-filter="基础款" aria-pressed="false">基础款</button>
+      </div>
+      <p class="result-hint" id="resultHint">共展示 8 支视频</p>
+
+      <div class="video-grid" id="videoGrid">
+        <article class="video-card" data-tags="通勤 基础款" data-title="通勤三件套的七种变化">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="通勤衬衫与直筒裤搭配示范，楠衣橱视频讲解三件套变化">
+            <span class="tag">通勤</span><span class="duration">4:12</span>
+          </div>
+          <div class="video-body">
+            <h3>一件白衬衫、一条直筒裤、一件针织开衫，怎么穿出七种通勤感</h3>
+            <p>从领口开合到腰线位置，逐帧讲解三件套的替换规则，适合周一到周五不重复的组合思路。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="1846">♥ 1,846</button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-id="v-04">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="季节 基础款" data-title="初秋叠穿的三个温度区间">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80" alt="初秋叠穿搭配示范，衬衣外搭针织马甲，楠衣橱视频温度区间解析">
+            <span class="tag">季节</span><span class="duration">5:36</span>
+          </div>
+          <div class="video-body">
+            <h3>初秋叠穿：18℃、22℃、26℃三个温度区间各穿什么</h3>
+            <p>用一张温度表解决早晚温差，叠穿不再臃肿，最外层始终可选、可脱、可收纳。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="2314">♥ 2,314</button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-id="v-07">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="日常" data-title="周末市集的松弛感造型">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=800&q=80" alt="周末市集松弛感造型，宽松外套搭配帆布鞋，楠衣橱视频实拍">
+            <span class="tag">日常</span><span class="duration">3:48</span>
+          </div>
+          <div class="video-body">
+            <h3>周末市集的松弛感：宽松廓形如何不显拖沓</h3>
+            <p>三步收紧视觉重心，用配饰与鞋型把休闲造型从“随便穿”变成“有想法”。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="1207">♥ 1,207</button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-id="v-11">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="通勤 季节" data-title="冬季大衣的内搭层次">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495385794356-15371f348c31?auto=format&fit=crop&w=800&q=80" alt="冬季大衣内搭层次示范，高领与马甲叠穿，楠衣橱视频讲解">
+            <span class="tag">季节</span><span class="duration">6:05</span>
+          </div>
+          <div class="video-body">
+            <h3>冬季大衣的内搭层次：三件以内解决保暖与利落</h3>
+            <p>讲解领口厚度、袖口留白与下摆比例，让大衣在室内脱下也依然完整。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="2689">♥ 2,689</button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-id="v-15">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="基础款 日常" data-title="白T的六种正装化处理">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=80" alt="白T恤与西装外套搭配示范，楠衣橱视频正装化处理讲解">
+            <span class="tag">基础款</span><span class="duration">4:41</span>
+          </div>
+          <div class="video-body">
+            <h3>白T恤的六种正装化处理，从打底到主角</h3>
+            <p>面料克重、领型与塞衣方式，决定一件基础款能不能撑住正式场合。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="1933">♥ 1,933</button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-id="v-19">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="日常 季节" data-title="梅雨季的轻量通勤装">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80" alt="梅雨季轻量通勤装示范，防水面料外套与速干裤，楠衣橱视频实拍">
+            <span class="tag">日常</span><span class="duration">5:12</span>
+          </div>
+          <div class="video-body">
+            <h3>梅雨季的轻量通勤装：速干面料怎么选不廉价</h3>
+            <p>从手感、垂坠度到配色，给出雨天造型的四个可执行检查点。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="1462">♥ 1,462</button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-id="v-22">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="通勤 日常" data-title="一裤多穿的直筒牛仔裤">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80" alt="直筒牛仔裤一裤多穿示范，搭配针织与衬衫，楠衣橱视频解说">
+            <span class="tag">通勤</span><span class="duration">4:27</span>
+          </div>
+          <div class="video-body">
+            <h3>直筒牛仔裤的一裤多穿：上班和周末只差一双鞋</h3>
+            <p>裤脚长度、腰线高低、色彩呼应，三个变量就能切换场合气质。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="1588">♥ 1,588</button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-id="v-26">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="基础款 季节" data-title="针织衫的领口与比例">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=800&q=80" alt="针织衫领口与比例搭配示范，楠衣橱视频讲解肩线与下摆">
+            <span class="tag">基础款</span><span class="duration">5:54</span>
+          </div>
+          <div class="video-body">
+            <h3>针织衫的领口与比例：肩线、下摆与袖长的毫米级调整</h3>
+            <p>不同肩颈条件如何选领口，怎么用下摆长度修正整身比例。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="2105">♥ 2,105</button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-id="v-31">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="concept">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80" alt="楠衣橱视频拍摄的衣橱整理现场，按季节与色系分区悬挂衣物">
+      </figure>
+      <div>
+        <span class="eyebrow">Concept</span>
+        <h2>楠衣橱视频的衣橱理念：少而准，比多而乱更有用</h2>
+        <p>很多人的衣橱并不缺衣服，缺的是被看清楚的机会。楠衣橱视频坚持把镜头对准真实的衣柜——有洗旧的衬衫、有买错颜色的外套，也有穿了五年依然合身的裤子。我们相信，搭配能力不是天赋，而是一套可以被讲解、被复制的判断方法。</p>
+        <ul class="feature-list">
+          <li><strong>先盘点，再购买。</strong> 每一季更新前先拍一次衣橱台账，用图片和时长估算单件穿着频率。</li>
+          <li><strong>用场景定单品。</strong> 通勤、周末、聚会三类场景先行，单品让位给使用场合。</li>
+          <li><strong>颜色不超过三组。</strong> 一身之内控制在三组颜色以内，主色、辅色、点缀色各司其职。</li>
+          <li><strong>留白给配饰。</strong> 基础款负责稳定，配饰负责变化，两者比例大约七三开。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Method</span>
+        <h2>楠衣橱视频的搭配方法：四步做出一个完整造型</h2>
+        <p>这套方法在栏目里反复出现，也是观众回看率最高的内容。它不依赖昂贵单品，只依赖顺序正确。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>定场景与温度</h3>
+          <p>先写清楚今天要去哪、待多久、室内外温差多大，再决定面料厚度与外套层级。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>选主色与轮廓</h3>
+          <p>从衣橱里挑出一件主色单品，确定上半身松紧关系，是收腰还是直落，一步定全局。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>修比例与层次</h3>
+          <p>调整腰线、下摆与袖长，用内紧外松或内松外收解决臃肿与拘谨两种极端。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>加配饰与检查</h3>
+          <p>鞋、包、饰品不超过三处重点，出门前对镜检查肩线、脚踝与发型三处细节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal">
+    <div class="wrap">
+      <article class="article">
+        <span class="eyebrow">Journal</span>
+        <h2>搭配手记：为什么很多人都低估了一条好裤子的作用</h2>
+        <p>在楠衣橱视频的选题会上，裤子始终是讨论最多的单品。上衣决定第一眼印象，裤子却决定身体比例能维持多久。一条出色的裤子，需要同时满足三个条件：腰臀贴合但不紧绷、裤腿从大腿到脚踝保持稳定线条、面料在站立与坐下之间不产生明显褶皱。</p>
+        <h3>先看版型，再看颜色</h3>
+        <p>直筒与微锥是日常最容易驾驭的两种版型。直筒适合与宽松上衣对话，让整体不会上下同宽；微锥适合与衬衫、针织衫组合，脚踝处留一点空隙会更利落。颜色方面，深蓝、炭灰、燕麦三类几乎能与整柜上衣兼容，值得优先纳入基础配置。</p>
+        <blockquote>判断一条裤子是否值得留下：把它和衣橱里三件上衣分别搭配一次，如果三次都能成立，它就该占据一个固定位置。</blockquote>
+        <h3>长度是隐藏的分水岭</h3>
+        <p>裤脚落在鞋面之上还是堆积在鞋面，效果差别很大。日常通勤建议裤脚刚好触及鞋面，不产生折痕；周末休闲可以适度堆叠，但需要搭配轻量鞋型，否则整个人会显得下沉。楠衣橱视频在多期内容里做过对比实验，同样一条裤子，仅调整裤脚长度，就改变了整身造型的比例观感。</p>
+        <h3>面料决定复穿率</h3>
+        <p>含少量弹力的混纺面料对久坐人群更友好，但要注意回弹速度；纯棉或亚麻更适合春秋，夏季选择轻薄混纺，冬季则看内里是否顺滑。真正高频穿着的裤子，往往不是最贵的，而是最不需要心理准备的。</p>
+        <div class="article-actions">
+          <button class="mini-btn like" data-count="962">♥ 962</button>
+          <button class="mini-btn save">☆ 收藏</button>
+          <button class="mini-btn copy" data-id="journal-pants">⧉ 复制链接</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于楠衣橱视频的常见问答</h2>
+        <p>我们把观众在评论区反复提到的问题整理在这里，答案都来自栏目实际拍摄过程中验证过的做法。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>楠衣橱视频适合什么样的观众？</summary>
+          <p>适合希望把现有衣橱穿出更多可能的上班族、学生与自由职业者。栏目内容不依赖高价位单品，也不强调身材门槛，重点是帮助观众建立自己可以反复使用的搭配判断。</p>
+        </details>
+        <details class="faq">
+          <summary>每支视频会提供哪些具体信息？</summary>
+          <p>一支完整的楠衣橱视频通常包含适用温度、所需单品清单、替换建议、比例调整要点以及一个可以立即照做的搭配顺序。多数视频时长在四到六分钟之间，方便在通勤路上看完。</p>
+        </details>
+        <details class="faq">
+          <summary>衣橱单品不多，也能按视频的方法操作吗？</summary>
+          <p>可以。栏目有多期内容专门讨论小衣橱方案，核心是用场景和比例替代数量。将单品控制在三组颜色以内，再通过叠穿和配饰变化，往往能覆盖大部分日常场合。</p>
+        </details>
+        <details class="faq">
+          <summary>为什么楠衣橱视频强调温度区间而不是季节？</summary>
+          <p>季节只是粗略标签，实际体感更接近温度与室内外停留时长。用一个温度区间去匹配厚度和层级，比按月份穿衣更准确，也更容易应对早晚温差。</p>
+        </details>
+        <details class="faq">
+          <summary>如何参与楠衣橱视频的选题？</summary>
+          <p>可以通过页面底部的投稿入口提交你想看的搭配难题，栏目会按月度主题挑选高频率问题做成专题内容。被采用的选题会在视频开头署名致谢。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="color:#f0c3a0;">Join</span>
+          <h2>把你的衣橱难题交给楠衣橱视频</h2>
+          <p>告诉我们你最想解决的搭配场景——通勤、出差、换季收纳还是临时聚会。楠衣橱视频会从收到的反馈里整理下一季的拍摄主题，并把可行的方案做成能直接照着穿的视频。</p>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-ghost" id="openDialog">投稿搭配难题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>楠衣橱视频</h3>
+        <p>楠衣橱视频是一档专注真实衣橱与日常造型的穿搭短视频栏目，记录基础款的多种可能，也记录每个人的穿衣习惯与生活方式。</p>
+        <p>所有搭配建议均基于日常场景与可替换单品，欢迎在评论中分享你的实践结果。</p>
+      </div>
+      <div>
+        <h3>栏目标签</h3>
+        <ul>
+          <li><a href="#videos">穿搭灵感短视频</a></li>
+          <li><a href="#method">四季衣橱搭配</a></li>
+          <li><a href="#journal">通勤穿搭教程</a></li>
+          <li><a href="#concept">衣橱管理方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#videos">视频库</a></li>
+          <li><a href="#concept">衣橱理念</a></li>
+          <li><a href="#method">搭配方法</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与投稿</h3>
+        <ul>
+          <li><a href="#join">选题投稿入口</a></li>
+          <li><a href="#videos">本周更新内容</a></li>
+          <li><a href="#main">回到页面顶部导航</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 楠衣橱视频 版权所有</span>
+      <span>内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<dialog id="contributeDialog" aria-labelledby="dialogTitle">
+  <div class="dialog-inner">
+    <h3 id="dialogTitle">投稿你的搭配难题</h3>
+    <p>写下你遇到的场景与困惑，例如“冬天大衣里怎么穿才不臃肿”。楠衣橱视频会定期从中挑选选题拍摄。</p>
+    <label for="topicInput" style="font-size:.85rem;color:var(--muted);">主题</label>
+    <input type="text" id="topicInput" placeholder="例如：出差三天的行李怎么精简">
+    <label for="topicDetail" style="font-size:.85rem;color:var(--muted);display:block;margin-top:.8rem;">详细描述</label>
+    <textarea id="topicDetail" rows="4" placeholder="补充你的城市、季节、场景与现有单品情况"></textarea>
+    <div class="dialog-actions">
+      <button class="btn btn-ghost" id="closeDialog">取消</button>
+      <button class="btn btn-primary" id="submitTopic">提交选题</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav a').forEach(function(a){ a.classList.remove('is-active'); });
+      e.target.classList.add('is-active');
+    }
+  });
+
+  /* 视频筛选与搜索 */
+  var searchInput = document.getElementById('videoSearch');
+  var grid = document.getElementById('videoGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.video-card'));
+  var hints = document.getElementById('resultHint');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+  var emptyEl = null;
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.dataset.title + ' ' + card.dataset.tags + ' ' + card.textContent).toLowerCase();
+      var matchTag = (activeFilter === 'all') || (card.dataset.tags.indexOf(activeFilter) !== -1);
+      var matchQuery = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyEl){
+      emptyEl.remove();
+      emptyEl = null;
+    }
+    if(visible === 0){
+      emptyEl = document.createElement('p');
+      emptyEl.className = 'empty-hint';
+      emptyEl.textContent = '没有找到匹配的楠衣橱视频，试试“通勤”“叠穿”或“基础款”等关键词。';
+      grid.appendChild(emptyEl);
+    }
+    hints.textContent = '共展示 ' + visible + ' 支视频';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞、收藏、复制链接 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var on = btn.classList.toggle('liked');
+      btn.textContent = '♥ ' + (on ? base + 1 : base).toLocaleString('zh-CN');
+      toast(on ? '已点赞，感谢支持楠衣橱视频' : '已取消点赞');
+    } else if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入你的收藏列表' : '已取消收藏');
+    } else if(btn.classList.contains('copy')){
+      var id = btn.dataset.id || 'top';
+      var url = location.href.split('#')[0] + '#' + id;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址'); });
+      } else {
+        var tmp = document.createElement('input');
+        tmp.value = url; document.body.appendChild(tmp); tmp.select();
+        try { document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+        catch(err){ toast('复制失败，请手动复制地址'); }
+        tmp.remove();
+      }
+    }
+  });
+
+  /* 卡片键盘可达 */
+  cards.forEach(function(card){
+    card.setAttribute('tabindex','0');
+    card.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){
+        e.preventDefault();
+        card.querySelector('.like').click();
+      }
+    });
+  });
+
+  /* 投稿弹窗 */
+  var dialog = document.getElementById('contributeDialog');
+  document.getElementById('openDialog').addEventListener('click', function(){
+    dialog.showModal();
+    document.getElementById('topicInput').focus();
+  });
+  document.getElementById('closeDialog').addEventListener('click', function(){ dialog.close(); });
+  document.getElementById('submitTopic').addEventListener('click', function(){
+    var t = document.getElementById('topicInput').value.trim();
+    if(!t){ toast('请先填写选题主题'); return; }
+    dialog.close();
+    document.getElementById('topicInput').value = '';
+    document.getElementById('topicDetail').value = '';
+    toast('选题已提交，楠衣橱视频会尽快整理');
+  });
+  dialog.addEventListener('click', function(e){
+    if(e.target === dialog) dialog.close();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
