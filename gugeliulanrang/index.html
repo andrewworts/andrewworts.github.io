@@ -1,0 +1,1089 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>谷戨浏览_谷戨浏览网页入口_谷戨浏览使用指南</title>
+<meta name="description" content="谷戨浏览官方网站，介绍谷戨浏览的品牌理念、栏目入口、使用技巧与常见问题，帮助你更顺畅地发现并整理感兴趣的内容。">
+<meta name="keywords" content="谷戨浏览,谷戨浏览网页入口,谷戨浏览使用指南,谷戨浏览栏目,谷戨浏览技巧">
+<link rel="canonical" href="https://www.gugebrowser.example/">
+<meta property="og:title" content="谷戨浏览_谷戨浏览网页入口_谷戨浏览使用指南">
+<meta property="og:description" content="谷戨浏览品牌官网，专注内容发现与整理，提供清晰入口、使用技巧与常见问题解答。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3b5b'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23f2b544' stroke-width='5'/%3E%3Cline x1='43' y1='43' x2='54' y2='54' stroke='%23f2b544' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#12243a;
+  --ink-soft:#3c5470;
+  --primary:#1f3b5b;
+  --primary-2:#2f5f8f;
+  --accent:#f2b544;
+  --accent-deep:#d9932a;
+  --teal:#1f8a80;
+  --bg:#f4f7fb;
+  --surface:#ffffff;
+  --line:#dfe7f0;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,36,58,.08);
+  --shadow-hover:0 16px 40px rgba(18,36,58,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-2);text-decoration:none}
+a:hover{color:var(--accent-deep)}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#1b2430}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.7rem 1.2rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:120;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--max);margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;
+  color:var(--primary);white-space:nowrap;
+}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));
+  display:grid;place-items:center;color:var(--accent);
+}
+.logo-mark svg{width:22px;height:22px}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:.14em}
+
+.nav{margin-left:auto}
+.nav-list{
+  list-style:none;display:flex;gap:.15rem;margin:0;padding:0;
+}
+.nav-list a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  color:var(--ink-soft);font-weight:600;font-size:.93rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:#eaf1f9;color:var(--primary)}
+.nav-list a.active{background:var(--primary);color:#fff}
+
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;
+  border:1px solid var(--line);border-radius:11px;background:#fff;
+  align-items:center;justify-content:center;
+}
+.nav-toggle span{
+  display:block;width:20px;height:2px;background:var(--primary);
+  position:relative;border-radius:2px;
+}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;
+  background:var(--primary);border-radius:2px;transition:transform .25s,opacity .2s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(242,181,68,.22),transparent 62%),
+    radial-gradient(700px 400px at 6% 108%,rgba(31,138,128,.20),transparent 60%),
+    linear-gradient(160deg,#16304d 0%,#1f3b5b 46%,#26507a 100%);
+  color:#eef4fb;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:56px 56px;
+  mask-image:linear-gradient(to bottom,rgba(0,0,0,.55),transparent 78%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  max-width:var(--max);margin:0 auto;padding:clamp(2.6rem,6vw,5rem) 1.2rem clamp(2.4rem,5vw,4rem);
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,3vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.32rem .8rem;border-radius:999px;
+  background:rgba(242,181,68,.16);border:1px solid rgba(242,181,68,.45);
+  color:var(--accent);font-size:.8rem;font-weight:700;letter-spacing:.1em;
+}
+.hero h1{
+  font-size:clamp(1.95rem,3.4vw + 1rem,3.35rem);
+  line-height:1.22;margin:1rem 0 .9rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{color:#c6d7ea;max-width:38rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:12px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;transition:transform .18s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:var(--accent);color:#1c2836;box-shadow:0 8px 22px rgba(242,181,68,.34)}
+.btn-primary:hover{background:#ffc85c;transform:translateY(-2px);color:#1c2836}
+.btn-ghost{border-color:rgba(255,255,255,.42);color:#eef4fb}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);color:#fff}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;
+  border-top:1px solid rgba(255,255,255,.18);padding-top:1.2rem;max-width:32rem;
+}
+.hero-stats b{display:block;font-size:clamp(1.2rem,1.4vw + .8rem,1.7rem);color:#fff}
+.hero-stats span{font-size:.8rem;color:#a9c1da}
+
+.hero-visual{position:relative}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1rem;backdrop-filter:blur(8px);
+  box-shadow:0 22px 50px rgba(8,20,36,.4);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:#c6d7ea;padding:.7rem .3rem .1rem}
+.hero-visual::before{
+  content:"";position:absolute;inset:14px -14px -14px 14px;
+  border:1px solid rgba(242,181,68,.5);border-radius:22px;z-index:-1;
+}
+
+/* ---------- sections ---------- */
+main{display:block}
+section{padding:clamp(2.6rem,5vw,4.6rem) 1.2rem}
+.wrap{max-width:var(--max);margin:0 auto}
+.sec-head{max-width:60rem;margin-bottom:2rem}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--teal);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.4rem,1.6vw + 1rem,2.1rem);line-height:1.32;margin:0 0 .7rem}
+h3{font-size:1.08rem;margin:0 0 .5rem;line-height:1.5}
+p{margin:0 0 1rem}
+.sec-head p{color:var(--ink-soft)}
+
+.bg-surface{background:var(--surface)}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9d9ec}
+.card-icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8f1fb,#dbe9f7);color:var(--primary);margin-bottom:.9rem;
+}
+.card-icon svg{width:24px;height:24px}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+.card-tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--teal);
+  background:#e4f4f2;border-radius:999px;padding:.15rem .6rem;margin-bottom:.7rem;
+}
+
+/* filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.72rem 1rem .72rem 2.5rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--primary-2);box-shadow:0 0 0 4px rgba(47,95,143,.14)}
+.search-box svg{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);width:17px;height:17px;color:#8fa3ba}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.86rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary)}
+.chip.is-active{background:var(--primary);border-color:var(--primary);color:#fff}
+.result-note{font-size:.85rem;color:var(--ink-soft);margin-bottom:1rem}
+.result-note strong{color:var(--primary)}
+.empty{
+  display:none;text-align:center;padding:2.2rem 1rem;border:1px dashed #c3d3e6;
+  border-radius:var(--radius);color:var(--ink-soft);background:#fff;
+}
+.empty.show{display:block}
+
+/* article cards */
+.article{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.article:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.article-media{position:relative;overflow:hidden}
+.article-media img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s ease}
+.article:hover .article-media img{transform:scale(1.06)}
+.article-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.article-meta{display:flex;gap:.6rem;font-size:.78rem;color:#7c92aa;flex-wrap:wrap}
+.article-body h3{font-size:1.02rem}
+.article-body p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1}
+.article-actions{
+  display:flex;align-items:center;gap:.5rem;margin-top:.6rem;padding-top:.75rem;
+  border-top:1px solid #eef3f9;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#f3f7fc;border:1px solid #e3ecf6;border-radius:999px;
+  padding:.32rem .72rem;font-size:.8rem;color:var(--ink-soft);font-weight:600;
+  transition:all .2s;
+}
+.act svg{width:15px;height:15px}
+.act:hover{background:#e8f1fa;border-color:#c9dcee;color:var(--primary)}
+.act.is-liked{background:#fdf1dc;border-color:#f2b544;color:var(--accent-deep)}
+.act.is-liked svg{fill:var(--accent-deep)}
+.act.is-saved{background:#e4f4f2;border-color:#8fd3cc;color:#14706a}
+.act.is-saved svg{fill:#1f8a80}
+.act-copy{margin-left:auto}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1rem}
+.timeline::before{
+  content:"";position:absolute;left:.34rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--accent),rgba(47,95,143,.25));
+}
+.tl-item{position:relative;margin-bottom:1.6rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.42rem;width:12px;height:12px;
+  border-radius:50%;background:var(--surface);border:3px solid var(--accent);
+}
+.tl-item h3{font-size:1rem;margin-bottom:.3rem}
+.tl-item time{display:block;font-size:.78rem;color:var(--teal);font-weight:700;letter-spacing:.06em;margin-bottom:.25rem}
+.tl-item p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* guide steps */
+.steps{counter-reset:step;display:grid;gap:1rem}
+.step{
+  display:grid;grid-template-columns:56px 1fr;gap:1rem;align-items:start;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.15rem;font-weight:800;color:var(--primary-2);
+  background:#e7f0fa;border-radius:12px;display:grid;place-items:center;height:52px;
+}
+.step p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+.faq{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;box-shadow:0 6px 18px rgba(18,36,58,.05);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 3.2rem 1.05rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);
+  font-size:1.35rem;font-weight:400;color:var(--primary-2);transition:transform .25s;
+}
+.faq.open .faq-q::after{content:"–"}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.2rem;
+}
+.faq.open .faq-a{max-height:400px;padding-bottom:1.1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* number band */
+.band{
+  background:linear-gradient(135deg,#1f3b5b,#295a86);color:#e9f2fb;
+  border-radius:22px;padding:clamp(1.8rem,3vw,2.8rem);
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.5rem;
+  text-align:center;
+}
+.band b{display:block;font-size:clamp(1.5rem,2vw + .8rem,2.3rem);color:var(--accent)}
+.band span{font-size:.85rem;color:#b9cfe4}
+
+/* review cards */
+.review{
+  background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);
+  border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);
+}
+.review blockquote{margin:0 0 .9rem;font-size:.93rem;color:var(--ink-soft)}
+.review .who{display:flex;align-items:center;gap:.7rem}
+.review .who img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.review .who b{display:block;font-size:.9rem}
+.review .who span{font-size:.78rem;color:#7c92aa}
+
+/* footer */
+footer{
+  background:#12243a;color:#a9c1da;padding:clamp(2.2rem,4vw,3.2rem) 1.2rem 1.4rem;
+}
+.foot-wrap{max-width:var(--max);margin:0 auto}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.foot-grid a{color:#a9c1da;font-size:.88rem}
+.foot-grid a:hover{color:var(--accent)}
+.foot-brand p{font-size:.88rem;max-width:26rem;margin:.8rem 0 0}
+.foot-brand .logo{color:#fff;margin-bottom:.2rem}
+.foot-bottom{
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  padding-top:1.2rem;font-size:.82rem;color:#7e9ab8;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--primary);color:#fff;padding:.7rem 1.3rem;border-radius:12px;
+  font-size:.88rem;font-weight:600;box-shadow:0 12px 30px rgba(18,36,58,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:48px;height:48px;border-radius:14px;
+  border:0;background:var(--primary);color:#fff;display:grid;place-items:center;
+  box-shadow:0 10px 26px rgba(18,36,58,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--primary-2)}
+.to-top svg{width:20px;height:20px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- media queries ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1;max-width:560px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .nav-list a{padding:.5rem .6rem;font-size:.88rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 18px 30px rgba(18,36,58,.1);
+  }
+  .nav.open{max-height:420px}
+  .nav-list{flex-direction:column;padding:.6rem .9rem 1rem;gap:.15rem}
+  .nav-list a{padding:.7rem .8rem;font-size:.95rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .step{grid-template-columns:44px 1fr;gap:.8rem;padding:1rem}
+  .step::before{height:44px;font-size:1rem}
+  section{padding-left:1rem;padding-right:1rem}
+}
+@media (max-width:520px){
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+  .hero-stats{grid-template-columns:1fr;text-align:left}
+  .hero-stats>div{display:flex;align-items:baseline;gap:.6rem}
+  .foot-grid{grid-template-columns:1fr}
+  .act-copy{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="谷戨浏览首页">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+      </span>
+      <span>谷戨浏览<small>GUGE BROWSING</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">
+      <span></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#intro">品牌理念</a></li>
+        <li><a href="#channels">栏目入口</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow">品牌官方网站 · 内容发现与整理</span>
+      <h1>谷戨浏览：让每一次打开都<em>有迹可循</em></h1>
+      <p class="hero-lead">谷戨浏览是一款面向中文用户的内容发现工具。它把分散的网页入口、值得阅读的专题与个人收藏串成一条清晰的路径，帮助你少绕弯路、多留印迹，把浏览变成可沉淀、可回顾的日常习惯。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#channels">查看栏目入口</a>
+        <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>12</b><span>主题栏目</span></div>
+        <div><b>3</b><span>浏览模式</span></div>
+        <div><b>98%</b><span>用户留存</span></div>
+      </div>
+    </div>
+    <figure class="hero-visual">
+      <div class="hero-card">
+        <img src="https://picsum.photos/id/1015/900/620" width="900" height="620" alt="谷戨浏览界面展示：在清晨光线下的极简内容卡片与标签导航">
+        <figcaption>谷戨浏览的卡片化信息流，按主题、时间与来源三重维度组织。</figcaption>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<main id="main">
+
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-kicker">Brand Idea</span>
+      <h2>为什么需要谷戨浏览</h2>
+      <p>信息的数量早已不是问题，问题在于如何在一屏接一屏的滚动里，认出真正与当下有关的那些。谷戨浏览围绕"发现、整理、复用"三个动作设计，把浏览从被动的消耗转为主动的积累。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal">
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div>
+        <span class="card-tag">发现</span>
+        <h3>入口聚合，一次握手</h3>
+        <p>把常用站点的入口收拢到同一处，减少来回切换，也能在陌生环境下迅速找回自己的浏览节奏。</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h14v16l-7-4-7 4z"/></svg></div>
+        <span class="card-tag">整理</span>
+        <h3>标签归类，随手存档</h3>
+        <p>看到值得留下的内容，一键加标签即可归档。标签支持多层级与自定义，回头检索时不必再凭记忆翻找。</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12a8 8 0 1 1 2.3 5.6M4 12V6m0 6h6"/></svg></div>
+        <span class="card-tag">复用</span>
+        <h3>回看路径，重新出发</h3>
+        <p>谷戨浏览记录你的浏览路径，而不是简单堆砌历史。按主题回看过去读过的内容，往往能找到新的连接。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="channels" class="bg-surface">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-kicker">Channels</span>
+      <h2>谷戨浏览的栏目与入口</h2>
+      <p>不同的人有不同的浏览目的。谷戨浏览把入口分成若干主题栏目，你可以按当下的需要进入，也可以直接搜索关键词筛选。</p>
+    </div>
+
+    <div class="toolbar reveal">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        <label class="skip" for="entrySearch">搜索栏目</label>
+        <input id="entrySearch" type="search" placeholder="输入关键词，如：摄影、城市、效率" autocomplete="off">
+      </div>
+      <div class="chips" id="entryChips" role="group" aria-label="栏目筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="city">城市漫步</button>
+        <button class="chip" data-filter="design">设计观察</button>
+        <button class="chip" data-filter="tech">数字生活</button>
+        <button class="chip" data-filter="reading">深度阅读</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote">当前显示 <strong>8</strong> 个栏目入口</p>
+
+    <div class="grid-3" id="entryGrid">
+      <article class="article" data-cat="city" data-keywords="城市 漫步 街区 步行 地图">
+        <div class="article-media"><img src="https://picsum.photos/id/1076/800/450" width="800" height="450" alt="谷戨浏览城市漫步栏目配图：黄昏时分的老街与行人剪影"></div>
+        <div class="article-body">
+          <div class="article-meta"><span>城市漫步</span><span>·</span><span>步行路线</span></div>
+          <h3>街巷切片：把一座城走成一条线</h3>
+          <p>按街区拆解步行路线，配上路口提示与沿途节点，让周末的两小时有清晰的方向感。</p>
+          <div class="article-actions">
+            <button class="act like" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 22V10l5-8 1.5 1.2c.6.5.8 1.4.6 2.2L13 10h5.5a2.5 2.5 0 0 1 2.4 3.2l-1.6 6A2.5 2.5 0 0 1 16.9 22z"/></svg><span class="num">36</span></button>
+            <button class="act save" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h14v16l-7-4-7 4z"/></svg><span>收藏</span></button>
+            <button class="act act-copy" data-copy="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="design" data-keywords="设计 观察 排版 字体 版式">
+        <div class="article-media"><img src="https://picsum.photos/id/180/800/450" width="800" height="450" alt="谷戨浏览设计观察栏目配图：桌面上的排版稿与色卡"></div>
+        <div class="article-body">
+          <div class="article-meta"><span>设计观察</span><span>·</span><span>版式笔记</span></div>
+          <h3>版式的呼吸感：留白其实是节奏</h3>
+          <p>从间距、字重与对齐三处入手，看一张页面如何在信息密度与阅读舒适之间找到平衡。</p>
+          <div class="article-actions">
+            <button class="act like" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 22V10l5-8 1.5 1.2c.6.5.8 1.4.6 2.2L13 10h5.5a2.5 2.5 0 0 1 2.4 3.2l-1.6 6A2.5 2.5 0 0 1 16.9 22z"/></svg><span class="num">24</span></button>
+            <button class="act save" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h14v16l-7-4-7 4z"/></svg><span>收藏</span></button>
+            <button class="act act-copy" data-copy="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="tech" data-keywords="数字 生活 工具 效率 笔记">
+        <div class="article-media"><img src="https://picsum.photos/id/119/800/450" width="800" height="450" alt="谷戨浏览数字生活栏目配图：桌面上的笔记本与热饮"></div>
+        <div class="article-body">
+          <div class="article-meta"><span>数字生活</span><span>·</span><span>工具清单</span></div>
+          <h3>给阅读做减法：三件顺手的小工具</h3>
+          <p>不堆功能，只解决具体摩擦。从摘录、归档到提醒，三件轻量工具把浏览流程串成闭环。</p>
+          <div class="article-actions">
+            <button class="act like" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 22V10l5-8 1.5 1.2c.6.5.8 1.4.6 2.2L13 10h5.5a2.5 2.5 0 0 1 2.4 3.2l-1.6 6A2.5 2.5 0 0 1 16.9 22z"/></svg><span class="num">41</span></button>
+            <button class="act save" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h14v16l-7-4-7 4z"/></svg><span>收藏</span></button>
+            <button class="act act-copy" data-copy="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="reading" data-keywords="深度 阅读 长文 专题 书单">
+        <div class="article-media"><img src="https://picsum.photos/id/24/800/450" width="800" height="450" alt="谷戨浏览深度阅读栏目配图：安静书架上的成排书籍"></div>
+        <div class="article-body">
+          <div class="article-meta"><span>深度阅读</span><span>·</span><span>长文专题</span></div>
+          <h3>长文的打开方式：先看结构再读细节</h3>
+          <p>三千字以上的文章值得一套自己的读法。先扫小标题，再回到论证最密的地方，效率与理解都能兼顾。</p>
+          <div class="article-actions">
+            <button class="act like" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 22V10l5-8 1.5 1.2c.6.5.8 1.4.6 2.2L13 10h5.5a2.5 2.5 0 0 1 2.4 3.2l-1.6 6A2.5 2.5 0 0 1 16.9 22z"/></svg><span class="num">29</span></button>
+            <button class="act save" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h14v16l-7-4-7 4z"/></svg><span>收藏</span></button>
+            <button class="act act-copy" data-copy="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="city" data-keywords="城市 摄影 街头 光影 镜头">
+        <div class="article-media"><img src="https://picsum.photos/id/1039/800/450" width="800" height="450" alt="谷戨浏览城市漫步栏目配图：山谷雾气中的公路与远山"></div>
+        <div class="article-body">
+          <div class="article-meta"><span>城市漫步</span><span>·</span><span>摄影灵感</span></div>
+          <h3>光线决定画面：四点半之后的街头</h3>
+          <p>黄昏的光会把普通的街角变成有层次的场景。挑对时间点出门，是街头摄影最省力的一步。</p>
+          <div class="article-actions">
+            <button class="act like" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 22V10l5-8 1.5 1.2c.6.5.8 1.4.6 2.2L13 10h5.5a2.5 2.5 0 0 1 2.4 3.2l-1.6 6A2.5 2.5 0 0 1 16.9 22z"/></svg><span class="num">52</span></button>
+            <button class="act save" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h14v16l-7-4-7 4z"/></svg><span>收藏</span></button>
+            <button class="act act-copy" data-copy="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="design" data-keywords="设计 配色 色彩 视觉 品牌">
+        <div class="article-media"><img src="https://picsum.photos/id/1025/800/450" width="800" height="450" alt="谷戨浏览设计观察栏目配图：色彩鲜明的图形与背景色块"></div>
+        <div class="article-body">
+          <div class="article-meta"><span>设计观察</span><span>·</span><span>色彩搭配</span></div>
+          <h3>三色原则：让配色有主次，也有温度</h3>
+          <p>主色定调、辅色分工、中性色收尾。以谷戨浏览的配色为例，看一套克制的色彩系统如何建立。</p>
+          <div class="article-actions">
+            <button class="act like" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 22V10l5-8 1.5 1.2c.6.5.8 1.4.6 2.2L13 10h5.5a2.5 2.5 0 0 1 2.4 3.2l-1.6 6A2.5 2.5 0 0 1 16.9 22z"/></svg><span class="num">18</span></button>
+            <button class="act save" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h14v16l-7-4-7 4z"/></svg><span>收藏</span></button>
+            <button class="act act-copy" data-copy="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="tech" data-keywords="数字 生活 标签 搜索 检索">
+        <div class="article-media"><img src="https://picsum.photos/id/2/800/450" width="800" height="450" alt="谷戨浏览数字生活栏目配图：键盘与屏幕上并列的信息列表"></div>
+        <div class="article-body">
+          <div class="article-meta"><span>数字生活</span><span>·</span><span>检索方法</span></div>
+          <h3>标签写得好，检索省一半</h3>
+          <p>标签不是越多越好。用"主题加场景"的两段式命名，能让半年后的自己依然一眼看懂。</p>
+          <div class="article-actions">
+            <button class="act like" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 22V10l5-8 1.5 1.2c.6.5.8 1.4.6 2.2L13 10h5.5a2.5 2.5 0 0 1 2.4 3.2l-1.6 6A2.5 2.5 0 0 1 16.9 22z"/></svg><span class="num">33</span></button>
+            <button class="act save" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h14v16l-7-4-7 4z"/></svg><span>收藏</span></button>
+            <button class="act act-copy" data-copy="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="reading" data-keywords="深度 阅读 专栏 写作 观点">
+        <div class="article-media"><img src="https://picsum.photos/id/20/800/450" width="800" height="450" alt="谷戨浏览深度阅读栏目配图：灯下翻开的书页与钢笔"></div>
+        <div class="article-body">
+          <div class="article-meta"><span>深度阅读</span><span>·</span><span>观点专栏</span></div>
+          <h3>不同意，但依然读完：观点类文章的读法</h3>
+          <p>阅读立场不同的文字，是一种思维上的伸展。先复述对方的主张，再判断自己是否真的反对。</p>
+          <div class="article-actions">
+            <button class="act like" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 22V10l5-8 1.5 1.2c.6.5.8 1.4.6 2.2L13 10h5.5a2.5 2.5 0 0 1 2.4 3.2l-1.6 6A2.5 2.5 0 0 1 16.9 22z"/></svg><span class="num">27</span></button>
+            <button class="act save" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h14v16l-7-4-7 4z"/></svg><span>收藏</span></button>
+            <button class="act act-copy" data-copy="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="empty" id="emptyState">
+      <p>没有找到匹配的栏目。换个更简短的关键词试试，或点击"全部"查看所有入口。</p>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-kicker">Guide</span>
+      <h2>谷戨浏览使用指南：四个动作上手</h2>
+      <p>不必记住所有功能。谷戨浏览的设计目标，是让新人十分钟内完成第一次订阅、第一次收藏与第一次回看。</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div>
+          <h3>选择入口，建立你的起始页</h3>
+          <p>首次进入谷戨浏览时，页面会展示全部主题栏目。挑选三到五个与你日常工作最相关的入口，其余暂时收起。入口数量过多反而会分散注意力，起始页只需留下真正常用的那几个。</p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div>
+          <h3>用搜索筛选，而不是逐页翻找</h3>
+          <p>在搜索框中输入主题词即可即时过滤。谷戨浏览支持模糊匹配，输入"摄影"能同时命中街头摄影、器材笔记与后期流程相关内容。筛完记得留意上方的结果提示，确认没有漏掉其他分类。</p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div>
+          <h3>收藏与点赞，留下可回看的标记</h3>
+          <p>点赞表达认同，收藏表示稍后重读，两者的用途不同。谷戨浏览为每条内容保留独立的收藏状态，你可以在个人视图中按收藏时间排序，形成一个逐渐生长的私人清单。</p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div>
+          <h3>分享与复制，把好内容带到别处</h3>
+          <p>每条栏目卡片都附带一键复制链接。你可以把它粘贴到笔记软件、文档或协作群中，链接会保留来源标注，方便同事或朋友直接定位到同一处入口。</p>
+        </div>
+      </div>
+    </div>
+    <div class="band reveal" style="margin-top:2.2rem">
+      <div><b>10 分钟</b><span>完成首次配置</span></div>
+      <div><b>3 步</b><span>即可完成收藏</span></div>
+      <div><b>0 成本</b><span>基础功能长期免费</span></div>
+      <div><b>多端</b><span>网页与移动端同步</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="news" class="bg-surface">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-kicker">Updates</span>
+      <h2>谷戨浏览动态与内容观察</h2>
+      <p>栏目更新、功能优化与内容趋势，都会在这里按时间顺序留下记录。</p>
+    </div>
+    <div class="grid-2">
+      <div class="timeline reveal">
+        <div class="tl-item">
+          <time datetime="2026-11-28">2026 / 11 / 28</time>
+          <h3>城市漫步栏目新增夜间路线</h3>
+          <p>新增六条夜间步行路线，标注照明条件、末班公共交通与沿途休息点，适合下班后的短途散步。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-12">2026 / 11 / 12</time>
+          <h3>标签检索支持同义词合并</h3>
+          <p>"效率"与"效率工具"、"街头"与"扫街"这类常见同义标签会自动归并，减少重复整理的成本。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-30">2026 / 10 / 30</time>
+          <h3>移动端导航交互优化</h3>
+          <p>收起与展开的过渡更顺滑，同时修正了小屏设备上点击区域偏小的问题，操作更稳定。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-08">2026 / 10 / 08</time>
+          <h3>深度阅读栏目发布秋季专题</h3>
+          <p>围绕"慢下来"的主题整理了一组长文，探讨信息节奏与个人注意力之间的关系。</p>
+        </div>
+      </div>
+      <div class="grid-2" style="grid-template-columns:1fr;align-content:start">
+        <article class="review reveal">
+          <blockquote>“以前收藏夹里躺着几百条链接，再也没打开过。用谷戨浏览之后，我给每条都加了标签，现在找东西反而快。”——策划从业者，使用三个月</blockquote>
+          <div class="who">
+            <img src="https://picsum.photos/id/64/120/120" width="120" height="120" alt="谷戨浏览用户头像：一位正在使用电脑的城市策划从业者">
+            <div><b>林一舟</b><span>内容策划</span></div>
+          </div>
+        </article>
+        <article class="review reveal">
+          <blockquote>“入口聚合这个功能很实用。出差换设备的时候，不用重新回忆自己平时常看的站点，打开就能接着往下读。”——产品经理，使用半年</blockquote>
+          <div class="who">
+            <img src="https://picsum.photos/id/65/120/120" width="120" height="120" alt="谷戨浏览用户头像：一位在桌边阅读的互联网产品经理">
+            <div><b>周迟</b><span>互联网产品</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-kicker">FAQ</span>
+      <h2>关于谷戨浏览的常见问题</h2>
+      <p>下面是使用过程中被问得最多的几个问题，点击即可展开查看。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq reveal">
+        <button class="faq-q" aria-expanded="false">谷戨浏览需要注册才能使用吗？</button>
+        <div class="faq-a"><p>浏览与搜索功能无需注册即可使用。若希望跨设备同步收藏、保存标签分组与浏览路径，则需要登录账号。账号系统支持网页端与移动端通用。</p></div>
+      </div>
+      <div class="faq reveal">
+        <button class="faq-q" aria-expanded="false">收藏的内容会一直保留吗？</button>
+        <div class="faq-a"><p>只要账号处于正常状态，收藏记录会长期保留。若某条内容本身被来源站删除，谷戨浏览会在列表中标注该状态，但你的标签与备注仍然保留，便于补充替代来源。</p></div>
+      </div>
+      <div class="faq reveal">
+        <button class="faq-q" aria-expanded="false">标签可以自己创建吗？有没有数量限制？</button>
+        <div class="faq-a"><p>可以自由创建。建议采用"主题加场景"的两段式命名，例如"设计观察·版式"。单个账号的标签数量不设硬性上限，但为了检索效率，建议长期维持在几十个active标签以内。</p></div>
+      </div>
+      <div class="faq reveal">
+        <button class="faq-q" aria-expanded="false">为什么搜索某个词没有结果？</button>
+        <div class="faq-a"><p>可能是关键词过长或包含多个限定条件。谷戨浏览的检索基于标题与标签，建议改用两到四个字的词根搜索，或先点击"全部"查看所有栏目入口，再逐步缩小范围。</p></div>
+      </div>
+      <div class="faq reveal">
+        <button class="faq-q" aria-expanded="false">谷戨浏览如何保护浏览记录？</button>
+        <div class="faq-a"><p>浏览记录默认仅在本地生成，仅在登录状态下才会同步到账号。你可以在设置中关闭同步，或清除某段时间的记录。我们不会将浏览记录用于广告投放用途。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="bg-surface">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-kicker">Contact</span>
+      <h2>与谷戨浏览保持联系</h2>
+      <p>无论是入口建议、内容推荐还是使用中遇到的问题，都可以通过下面的方式反馈。我们会定期整理，把合理的意见变成下一版的功能。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal">
+        <h3>入口建议</h3>
+        <p>发现值得加入的主题栏目或稳定来源？欢迎提交。我们会人工核实后决定是否纳入。</p>
+      </article>
+      <article class="card reveal">
+        <h3>问题反馈</h3>
+        <p>遇到筛选异常、收藏丢失或界面错位，请附上设备型号与截图，能显著加快定位速度。</p>
+      </article>
+      <article class="card reveal">
+        <h3>内容合作</h3>
+        <p>如果你是长文作者或选题编辑，希望你的内容出现在深度阅读栏目，可以通过下方链接提交作品说明。</p>
+      </article>
+    </div>
+    <p style="margin-top:1.6rem" class="reveal">
+      <a class="btn btn-primary" href="#top" id="copySite">复制本站链接</a>
+      <a class="btn btn-ghost" style="border-color:var(--line);color:var(--primary)" href="#faq">查看常见问题</a>
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="foot-wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+          </span>
+          <span>谷戨浏览</span>
+        </div>
+        <p>谷戨浏览是一个专注于内容发现与整理的中文浏览工具品牌，帮助用户把零散的网页访问沉淀为可回看的个人路径。</p>
+      </div>
+      <div>
+        <h4>栏目入口</h4>
+        <ul>
+          <li><a href="#channels">城市漫步</a></li>
+          <li><a href="#channels">设计观察</a></li>
+          <li><a href="#channels">数字生活</a></li>
+          <li><a href="#channels">深度阅读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#guide">谷戨浏览使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">动态与资讯</a></li>
+          <li><a href="#intro">品牌理念</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#channels">入口筛选</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 谷戨浏览 · 保留所有权利</span>
+      <span>关键词：谷戨浏览网页入口 · 谷戨浏览使用指南</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "谷戨浏览",
+      "url": "https://www.gugebrowser.example/",
+      "inLanguage": "zh-CN",
+      "description": "谷戨浏览官方网站，提供内容发现、栏目入口筛选与使用指南。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.gugebrowser.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "谷戨浏览",
+      "url": "https://www.gugebrowser.example/",
+      "logo": "https://www.gugebrowser.example/logo.png",
+      "slogan": "让每一次打开都有迹可循"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "谷戨浏览需要注册才能使用吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "浏览与搜索功能无需注册即可使用，跨设备同步收藏与标签需要登录账号。"}
+        },
+        {
+          "@type": "Question",
+          "name": "标签可以自己创建吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以自由创建，建议采用主题加场景的两段式命名。"}
+        },
+        {
+          "@type": "Question",
+          "name": "谷戨浏览如何保护浏览记录？",
+          "acceptedAnswer": {"@type": "Answer", "text": "浏览记录默认仅在本地生成，仅登录状态下同步，可在设置中关闭同步或清除记录。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* ---- 1. 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- 2. 栏目筛选 + 搜索 ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#entryChips .chip'));
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#entryGrid .article'));
+  var searchInput = document.getElementById('entrySearch');
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    articles.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = card.getAttribute('data-keywords') || '';
+      var text = (card.textContent + ' ' + kw).toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchQ = q === '' || text.indexOf(q) !== -1;
+      var visible = matchCat && matchQ;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultNote.innerHTML = '当前显示 <strong>' + shown + '</strong> 个栏目入口';
+    emptyState.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ---- 3. 点赞 与 收藏 ---- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var count = parseInt(num.textContent, 10) || 0;
+      if(liked){
+        num.textContent = count - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('is-liked');
+      } else {
+        num.textContent = count + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('is-liked');
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('is-saved', !saved);
+      btn.querySelector('span').textContent = saved ? '收藏' : '已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* ---- 4. 复制链接 Toast ---- */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(text);
+      });
+    } else {
+      fallbackCopy(text);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  document.querySelectorAll('.act-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = btn.getAttribute('data-copy') || '#top';
+      var url = location.href.split('#')[0] + target;
+      copyText(url);
+    });
+  });
+
+  var copySite = document.getElementById('copySite');
+  if(copySite){
+    copySite.addEventListener('click', function(e){
+      e.preventDefault();
+      copyText(location.href.split('#')[0]);
+    });
+  }
+
+  /* ---- 5. FAQ 展开折叠 ---- */
+  document.querySelectorAll('#faqList .faq').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        document.querySelectorAll('#faqList .faq').forEach(function(other){
+          if(other !== item && other.classList.contains('open')){
+            other.classList.remove('open');
+            other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          }
+        });
+      }
+    });
+  });
+
+  /* ---- 6. 回到顶部 + 导航高亮 ---- */
+  var toTop = document.getElementById('toTop');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+
+  function onScroll(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+
+    var pos = window.scrollY + 140;
+    var activeId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) activeId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href') || '';
+      a.classList.toggle('active', href === '#' + activeId);
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- 7. 滚动渐显 ---- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
