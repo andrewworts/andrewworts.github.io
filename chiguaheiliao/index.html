@@ -1,0 +1,968 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吃瓜黑料游戏_热门吃瓜游戏合集_黑料爆料互动游戏</title>
+<meta name="description" content="吃瓜黑料游戏官方网站，汇集热门吃瓜互动游戏、爆料推理玩法与玩家社区动态，提供实时资讯、玩法解析与安全提示，带你理性吃瓜、畅快游戏。">
+<meta name="keywords" content="吃瓜黑料游戏,吃瓜游戏,黑料爆料,互动推理游戏,吃瓜社区">
+<meta name="author" content="吃瓜黑料游戏">
+<meta property="og:title" content="吃瓜黑料游戏_热门吃瓜游戏合集_黑料爆料互动游戏">
+<meta property="og:description" content="吃瓜黑料游戏官方网站，汇集热门吃瓜互动游戏、爆料推理玩法与玩家社区动态。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.chiguaheiliaogame.example/">
+<style>
+:root{
+  --brand:#6d4bd8;
+  --brand-dark:#4b2fa8;
+  --brand-light:#a58ef5;
+  --accent:#ff7a59;
+  --accent-soft:#ffe9e2;
+  --ink:#1c1a2b;
+  --ink-2:#3d3a55;
+  --muted:#6b6884;
+  --line:#e6e3f2;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --ok:#16a37a;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(60,40,140,.10);
+  --shadow-lg:0 18px 46px rgba(60,40,140,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* 顶部 */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;
+}
+.logo{
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:900;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;
+}
+nav.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:#efeaff;color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:42px;height:42px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:1.25rem;cursor:pointer;
+}
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;padding:.6rem 4%;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{padding:.7rem .8rem}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 460px at 12% -10%,#e6dcff 0%,transparent 60%),
+    radial-gradient(800px 420px at 92% 0%,#ffd9cc 0%,transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--accent-soft);color:#b4421f;
+  padding:.35rem .85rem;border-radius:999px;
+  font-size:.82rem;font-weight:700;letter-spacing:.4px;
+}
+h1{
+  font-size:clamp(1.9rem,4.6vw,3rem);
+  line-height:1.25;margin:.9rem 0 .7rem;letter-spacing:.5px;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{
+  color:var(--ink-2);font-size:clamp(1rem,1.6vw,1.1rem);max-width:46ch;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.4rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;box-shadow:0 8px 20px rgba(109,75,216,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(109,75,216,.36);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#d8d0f7}
+.btn-ghost:hover{background:#f3eeff;transform:translateY(-2px)}
+.hero-figure{
+  position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid #ece7ff;background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;
+  background:rgba(28,26,43,.82);color:#fff;backdrop-filter:blur(6px);
+  padding:.5rem .9rem;border-radius:12px;font-size:.82rem;line-height:1.5;
+}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(1.6rem,3vw,2.4rem);
+}
+.stats .stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;text-align:center;
+  transition:transform .2s,box-shadow .2s;
+}
+.stats .stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stats b{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stats span{font-size:.8rem;color:var(--muted)}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{margin-bottom:1.6rem;max-width:70ch}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .5rem;line-height:1.3;
+}
+.sec-head p{color:var(--muted);margin:0}
+.tagline{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1px}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#d9cffb}
+.card-media{position:relative;overflow:hidden;background:#efecfb}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:10px;left:10px;
+  background:rgba(109,75,216,.92);color:#fff;font-size:.75rem;font-weight:700;
+  padding:.25rem .6rem;border-radius:8px;letter-spacing:.3px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.6rem;
+  border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.3rem .65rem;border-radius:999px;font-size:.8rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.act:hover{background:#f3eeff;border-color:#cfc2fa;transform:translateY(-1px)}
+.act.liked{background:#ffe9e2;border-color:#ffb59c;color:#c73f18;font-weight:700}
+.act.saved{background:#e6f7f1;border-color:#9fdfc9;color:#0e7a5c;font-weight:700}
+
+/* 筛选 + 搜索 */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:.85rem 1rem;margin-bottom:1.3rem;
+}
+.tools input[type=search]{
+  flex:1 1 220px;min-width:180px;
+  padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.94rem;color:var(--ink);background:#fbfaff;
+}
+.tools input[type=search]:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(165,142,245,.28)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:999px;font-size:.84rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{background:#f3eeff}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.filter-note{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+.empty-hint{
+  display:none;text-align:center;padding:2rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:16px;background:#fff;
+}
+
+/* 玩法解析 */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+@media (max-width:960px){.flow{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.flow{grid-template-columns:1fr}}
+.flow-item{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.2rem 1.1rem;position:relative;
+  transition:transform .2s,box-shadow .2s;
+}
+.flow-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.flow-item::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;top:-14px;left:14px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;
+  font-weight:800;font-size:.78rem;padding:.22rem .6rem;border-radius:8px;
+}
+.flow-item h3{margin:.6rem 0 .4rem;font-size:1.02rem}
+.flow-item p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* 长文区 */
+.article-band{
+  background:linear-gradient(180deg,#ffffff,#f4f1ff);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.article-grid{display:grid;grid-template-columns:1.6fr .9fr;gap:clamp(1.2rem,3vw,2.4rem)}
+@media (max-width:900px){.article-grid{grid-template-columns:1fr}}
+.prose h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .8rem}
+.prose h3{font-size:1.1rem;margin:1.5rem 0 .5rem;color:var(--brand-dark)}
+.prose p{margin:0 0 1rem;color:var(--ink-2)}
+.prose ul{margin:0 0 1rem;padding-left:1.2rem;color:var(--ink-2)}
+.prose li{margin-bottom:.4rem}
+.aside-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  box-shadow:var(--shadow);height:fit-content;position:sticky;top:84px;
+}
+@media (max-width:900px){.aside-box{position:static}}
+.aside-box h3{margin:0 0 .7rem;font-size:1.05rem}
+.aside-box ol{margin:0;padding-left:1.15rem;color:var(--ink-2);font-size:.92rem}
+.aside-box li{margin-bottom:.55rem}
+.mini-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.6rem}
+.mini-list li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem;color:var(--ink-2);
+  border-bottom:1px dashed var(--line);padding-bottom:.6rem;
+}
+.mini-list li:last-child{border-bottom:none;padding-bottom:0}
+.mini-list strong{color:var(--brand-dark)}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .18s;
+}
+.faq-q:hover{background:#f7f4ff}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-weight:900}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* 社区动态 */
+.community-band{background:linear-gradient(160deg,#221c47,#3a2a7a 60%,#5a3ca8);color:#fff}
+.community-band .sec-head h2{color:#fff}
+.community-band .sec-head p{color:#cdc3f5}
+.community-band .tagline{color:#ffb59c}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+@media (max-width:960px){.posts{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.posts{grid-template-columns:1fr}}
+.post{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  border-radius:16px;padding:1.1rem;backdrop-filter:blur(6px);
+  transition:transform .2s,background .2s;
+}
+.post:hover{transform:translateY(-4px);background:rgba(255,255,255,.16)}
+.post .who{display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem}
+.avatar{
+  width:36px;height:36px;border-radius:50%;flex:0 0 36px;
+  background:linear-gradient(135deg,#ffb59c,#a58ef5);
+  display:grid;place-items:center;font-weight:800;color:#2a1b5e;font-size:.85rem;
+}
+.post .who b{font-size:.92rem}
+.post .who small{display:block;color:#c7bdf0;font-size:.76rem}
+.post p{margin:0 0 .8rem;color:#ece7ff;font-size:.9rem}
+.post .meta{font-size:.78rem;color:#bdb2ec}
+
+/* 提示条 */
+.notice{
+  background:var(--accent-soft);border:1px solid #ffcdbb;border-radius:16px;
+  padding:1.1rem 1.2rem;display:flex;gap:.8rem;align-items:flex-start;color:#8c3416;
+}
+.notice strong{color:#b4421f}
+.notice p{margin:0;font-size:.92rem}
+
+/* 页脚 */
+footer.site-footer{
+  background:#1a1729;color:#c8c3e0;padding:clamp(2.2rem,4vw,3rem) 0 1.4rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer li{margin-bottom:.45rem}
+footer a{color:#c8c3e0;transition:color .18s}
+footer a:hover{color:#fff}
+.foot-note{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;color:#9c95bd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:18px;bottom:20px;z-index:70;
+  width:46px;height:46px;border-radius:14px;border:1px solid #d8d0f7;
+  background:#fff;color:var(--brand-dark);font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:#241f3d;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"吃瓜黑料游戏",
+  "url":"https://www.chiguaheiliaogame.example/",
+  "description":"吃瓜黑料游戏官方网站，汇集热门吃瓜互动游戏、爆料推理玩法与玩家社区动态。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"吃瓜黑料游戏",
+    "slogan":"理性吃瓜，畅快互动"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.chiguaheiliaogame.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="吃瓜黑料游戏首页">
+      <span class="dot" aria-hidden="true">瓜</span>吃瓜黑料游戏
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热门吃瓜</a></li>
+        <li><a href="#games">游戏合集</a></li>
+        <li><a href="#howto">玩法解析</a></li>
+        <li><a href="#insight">深度观察</a></li>
+        <li><a href="#community">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 冬季更新 · 吃瓜黑料游戏</span>
+        <h1 id="heroTitle">吃瓜黑料游戏：在<em>理性与趣味</em>之间，读懂每一张瓜牌</h1>
+        <p class="lead">这里汇聚当下最受关注的吃瓜黑料游戏玩法，从线索卡推理到阵营博弈，从爆料对局到复盘记录。我们坚持把热闹讲清楚、把规则讲明白，让每一次围观都成为一次有质量的互动体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#games">浏览游戏合集</a>
+          <a class="btn btn-ghost" href="#howto">查看玩法解析</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="多名玩家围坐在一起进行吃瓜黑料游戏互动对局的场景" loading="lazy" width="900" height="675">
+        <figcaption class="hero-badge">实时在线对局 · 线索公开 · 规则透明</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>128+</b><span>吃瓜游戏玩法</span></div>
+        <div class="stat"><b>36.5万</b><span>累计参与玩家</span></div>
+        <div class="stat"><b>4.8</b><span>玩家综合评分</span></div>
+        <div class="stat"><b>12 场/天</b><span>公开主题赛</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门吃瓜 -->
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">HOT 本周焦点</span>
+        <h2 id="hotTitle">热门吃瓜黑料游戏速览</h2>
+        <p>以下内容按热度与玩家讨论度整理，涵盖线索推理、阵营对撞与轻量社交三类吃瓜玩法，适合碎片时间快速上手。</p>
+      </div>
+      <div class="grid-3" id="hotGrid">
+        <article class="card" data-tag="推理">
+          <div class="card-media">
+            <span class="card-tag">推理</span>
+            <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?auto=format&fit=crop&w=700&q=70" alt="玩家手持线索卡片进行吃瓜黑料游戏推理的桌面特写" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>瓜田探长：六张线索拼真相</h3>
+            <p>玩家轮流翻开线索卡，通过时间线与截图细节判断爆料真假，全程无需复杂道具，一局约十五分钟。</p>
+            <div class="card-foot">
+              <button class="act" data-like aria-pressed="false">👍 点赞 <span class="num">312</span></button>
+              <button class="act" data-save aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="对撞">
+          <div class="card-media">
+            <span class="card-tag">对撞</span>
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="两名玩家在吃瓜黑料游戏阵营对撞环节中辩论交流" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>双面爆料局：谁在带节奏</h3>
+            <p>阵营双方各持一份不完整黑料，通过提问与举证相互拆台，考验表达的克制与逻辑的严密程度。</p>
+            <div class="card-foot">
+              <button class="act" data-like aria-pressed="false">👍 点赞 <span class="num">268</span></button>
+              <button class="act" data-save aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="社交">
+          <div class="card-media">
+            <span class="card-tag">社交</span>
+            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=70" alt="朋友聚会中使用手机进行吃瓜黑料游戏投票的轻松场面" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>瓜事连连：碎片时间的围观派对</h3>
+            <p>轻量投票玩法，三条短爆料配两轮匿名点评，适合朋友小聚或通勤路上随手开一局，节奏轻快不吃力。</p>
+            <div class="card-foot">
+              <button class="act" data-like aria-pressed="false">👍 点赞 <span class="num">241</span></button>
+              <button class="act" data-save aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 游戏合集 -->
+  <section id="games" aria-labelledby="gamesTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">COLLECTION 合集</span>
+        <h2 id="gamesTitle">吃瓜黑料游戏合集与筛选</h2>
+        <p>输入关键词或点击分类标签，即时筛选下方吃瓜黑料游戏条目，结果会实时更新，不会跳转页面。</p>
+      </div>
+
+      <div class="tools">
+        <label class="sr-only" for="gameSearch">搜索吃瓜黑料游戏</label>
+        <input type="search" id="gameSearch" placeholder="搜索玩法名称，如：推理、阵营、投票…" autocomplete="off">
+        <div class="chips" role="group" aria-label="分类筛选">
+          <button class="chip active" data-filter="全部">全部</button>
+          <button class="chip" data-filter="推理">推理</button>
+          <button class="chip" data-filter="对撞">对撞</button>
+          <button class="chip" data-filter="社交">社交</button>
+          <button class="chip" data-filter="竞速">竞速</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 6 个玩法条目。</p>
+
+      <div class="grid-3" id="gameGrid">
+        <article class="card" data-tag="推理" data-name="瓜田探长 六张线索拼真相">
+          <div class="card-media">
+            <span class="card-tag">推理</span>
+            <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?auto=format&fit=crop&w=700&q=70" alt="瓜田探长吃瓜黑料游戏使用的线索卡牌摆放示意" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>瓜田探长：六张线索拼真相</h3>
+            <p>经典推理入门局，靠线索卡与时间线交叉验证，新手三分钟即可理解规则。</p>
+            <div class="card-foot">
+              <button class="act" data-like aria-pressed="false">👍 点赞 <span class="num">312</span></button>
+              <button class="act" data-save aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="对撞" data-name="双面爆料局 谁在带节奏">
+          <div class="card-media">
+            <span class="card-tag">对撞</span>
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="双面爆料局阵营对撞阶段玩家发言辩论" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>双面爆料局：谁在带节奏</h3>
+            <p>双边信息不对称，靠提问逼迫对手暴露漏洞，适合喜欢辩论的玩家组队体验。</p>
+            <div class="card-foot">
+              <button class="act" data-like aria-pressed="false">👍 点赞 <span class="num">268</span></button>
+              <button class="act" data-save aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="社交" data-name="瓜事连连 碎片时间围观派对">
+          <div class="card-media">
+            <span class="card-tag">社交</span>
+            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=70" alt="手机端瓜事连连吃瓜黑料游戏投票界面操作场景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>瓜事连连：碎片时间围观派对</h3>
+            <p>三条短爆料、两轮匿名点评，五分钟收一局，适合路上、午休与等位时刻。</p>
+            <div class="card-foot">
+              <button class="act" data-like aria-pressed="false">👍 点赞 <span class="num">241</span></button>
+              <button class="act" data-save aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="竞速" data-name="瓜速接力 限时爆料抢答赛">
+          <div class="card-media">
+            <span class="card-tag">竞速</span>
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="瓜速接力限时抢答环节中玩家快速判断爆料真伪" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>瓜速接力：限时爆料抢答赛</h3>
+            <p>倒计时内判断爆料真伪并抢答，答对加速、答错扣时，节奏紧凑充满紧张感。</p>
+            <div class="card-foot">
+              <button class="act" data-like aria-pressed="false">👍 点赞 <span class="num">197</span></button>
+              <button class="act" data-save aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="推理" data-name="沉默证人 无口供破局">
+          <div class="card-media">
+            <span class="card-tag">推理</span>
+            <img src="https://images.unsplash.com/photo-1509869175650-a1d97972541a?auto=format&fit=crop&w=700&q=70" alt="沉默证人玩法中玩家仅凭物证推断吃瓜事件经过" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>沉默证人：无口供破局</h3>
+            <p>全程没有任何人证，只能依靠物证卡交叉比对，考验观察力与细节记忆力。</p>
+            <div class="card-foot">
+              <button class="act" data-like aria-pressed="false">👍 点赞 <span class="num">173</span></button>
+              <button class="act" data-save aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="社交" data-name="瓜友茶话会 匿名点评局">
+          <div class="card-media">
+            <span class="card-tag">社交</span>
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=70" alt="瓜友茶话会圆形桌面布局下的多人匿名点评互动" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>瓜友茶话会：匿名点评局</h3>
+            <p>匿名卡片点评加综合评分，气氛轻松无压力，适合初次接触吃瓜黑料游戏的玩家。</p>
+            <div class="card-foot">
+              <button class="act" data-like aria-pressed="false">👍 点赞 <span class="num">158</span></button>
+              <button class="act" data-save aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-hint" id="emptyHint">没有匹配的玩法条目，试试更换关键词或切换分类标签。</div>
+    </div>
+  </section>
+
+  <!-- 玩法解析 -->
+  <section id="howto" aria-labelledby="howtoTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">HOW TO PLAY</span>
+        <h2 id="howtoTitle">吃瓜黑料游戏怎么玩：四步完成一局</h2>
+        <p>无论选择哪种吃瓜黑料游戏变体，核心流程都围绕“信息呈现—交叉验证—公开讨论—结果复盘”展开。掌握这四步，任何变体都能快速适应。</p>
+      </div>
+      <div class="flow">
+        <div class="flow-item">
+          <h3>阅读爆料卡</h3>
+          <p>发牌后先通读手中的爆料卡，标记时间、地点与人物关系三类要素，作为后续判断的基础。</p>
+        </div>
+        <div class="flow-item">
+          <h3>交叉验证线索</h3>
+          <p>把不同玩家的线索放在同一时间轴上比对，注意前后冲突之处，冲突点往往就是关键突破口。</p>
+        </div>
+        <div class="flow-item">
+          <h3>公开讨论陈述</h3>
+          <p>按顺序陈述观点并接受追问，表达尽量只说事实与推断依据，避免情绪化下结论影响队友判断。</p>
+        </div>
+        <div class="flow-item">
+          <h3>结算与复盘</h3>
+          <p>公布真相后回看整局记录，找出误判节点，复盘是吃瓜黑料游戏提升判断力最有效的环节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度观察 -->
+  <section id="insight" class="article-band" aria-labelledby="insightTitle">
+    <div class="wrap article-grid">
+      <div class="prose">
+        <span class="tagline">INSIGHT 深度观察</span>
+        <h2 id="insightTitle">为什么吃瓜黑料游戏值得被理性看待</h2>
+        <p>吃瓜黑料游戏之所以在近两年迅速走红，本质上是把人们围观热点时的真实心理搬进了可控的规则框架：谁掌握的信息更多，谁的表述更有说服力，谁又能识破刻意引导的节奏。它并不鼓励无端猜测，反而用游戏化的方式训练参与者区分“事实”与“推测”的能力。</p>
+
+        <h3>信息分层带来的参与感</h3>
+        <p>在多数吃瓜黑料游戏中，每位玩家拿到的信息都是不完整的，这种设计制造出天然的信息差。玩家既需要保护自己的关键线索，又需要通过提问从别人那里换取有效信息，一局游戏的张力几乎全部来自这种小心翼翼的交换过程。</p>
+
+        <h3>规则透明是乐趣的前提</h3>
+        <p>凡是规则含糊、边界不清的对局，往往会迅速滑向情绪对抗。认真设计的吃瓜黑料游戏会提前写明判定标准、发言顺序与胜负条件，让争议留在牌桌上而不是人身上。这也是我们整理玩法合集时始终坚持的原则：先讲清规则，再谈趣味。</p>
+
+        <h3>常见的三类误解</h3>
+        <ul>
+          <li><strong>以为越夸张越好玩：</strong>实际上，越是贴近日常细节的爆料卡，讨论质量越高，玩家的推理意愿也越强。</li>
+          <li><strong>以为只要嘴快就能赢：</strong>多数变体的胜负取决于举证完整度，发言速度只在竞速类玩法中占权重。</li>
+          <li><strong>以为新手不适合参与：</strong>入门变体通常设置信息提示与二次确认，新手完成一局后基本可以独立上手。</li>
+        </ul>
+
+        <h3>对内容生态的正向意义</h3>
+        <p>当玩家习惯了在游戏里追问“证据是什么”“这条信息从哪来”，回到真实的信息环境时，也会更愿意多问一句。这种迁移效应，正是吃瓜黑料游戏被许多内容社区视为优质互动形式的真正原因。</p>
+      </div>
+
+      <aside class="aside-box" aria-label="延伸阅读">
+        <h3>延伸阅读</h3>
+        <ol>
+          <li>线索卡的三种常见伪造方式与识别要点</li>
+          <li>阵营对撞局里，如何用开放式提问拆解对手逻辑</li>
+          <li>复盘记录怎么写，才能有效提升判断准确率</li>
+          <li>轻量社交变体的主持人口播节奏建议</li>
+        </ol>
+        <hr style="border:none;border-top:1px dashed var(--line);margin:1rem 0">
+        <h3>本周事件速览</h3>
+        <ul class="mini-list">
+          <li><strong>12/02</strong><span>冬季主题赛开放报名，新增“证据公开”规则变体。</span></li>
+          <li><strong>12/01</strong><span>官方规则手册更新，补充了匿名点评的计分说明。</span></li>
+          <li><strong>11/30</strong><span>玩家社区发起“干净吃瓜”倡议，倡导尊重当事人隐私。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 社区动态 -->
+  <section id="community" class="community-band" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">COMMUNITY 社区</span>
+        <h2 id="communityTitle">吃瓜黑料游戏社区动态</h2>
+        <p>来自玩家的真实对局记录与经验分享，内容经过整理筛选，帮助新玩家更快找到适合自己的玩法节奏。</p>
+      </div>
+      <div class="posts">
+        <article class="post">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">瓜</span>
+            <div><b>浮光掠影</b><small>资深推理玩家</small></div>
+          </div>
+          <p>昨晚打了三局瓜田探长，第三局才意识到时间线里那处矛盾其实是故意留的干扰项。停下来重看线索卡，比急着发言有用得多。</p>
+          <span class="meta">12 月 2 日 · 推理专区</span>
+        </article>
+        <article class="post">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">料</span>
+            <div><b>听风者阿泽</b><small>整理型玩家</small></div>
+          </div>
+          <p>把常见的爆料卡错误类型整理成了四类清单，每打完一局就对照勾选一遍，误判率明显降下来了，分享给还在摸索的朋友。</p>
+          <span class="meta">12 月 1 日 · 玩法交流</span>
+        </article>
+        <article class="post">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">黑</span>
+            <div><b>小满不吃亏</b><small>主持志愿者</small></div>
+          </div>
+          <p>主持轻量社交局最关键的其实是控制每轮发言时长，一给够时间就会开始跑题。经验是三句话收尾，立刻进入投票环节。</p>
+          <span class="meta">11 月 30 日 · 主持心得</span>
+        </article>
+        <article class="post">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">料</span>
+            <div><b>夜读三页</b><small>新人玩家</small></div>
+          </div>
+          <p>第一次玩双面爆料局有点跟不上节奏，后来先把两方立场写下来再发言，思路清楚很多。新手真的不用怕，规则读一遍就能上手。</p>
+          <span class="meta">11 月 29 日 · 新手答疑</span>
+        </article>
+        <article class="post">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">瓜</span>
+            <div><b>长街与雾</b><small>竞速玩法爱好者</small></div>
+          </div>
+          <p>瓜速接力最上头的不是抢答，而是答错之后只剩十几秒的那一瞬间。建议新手先打慢速模式，把判断流程练成习惯再提速。</p>
+          <span class="meta">11 月 28 日 · 竞速专区</span>
+        </article>
+        <article class="post">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">黑</span>
+            <div><b>拾光记</b><small>社区编辑</small></div>
+          </div>
+          <p>冬季主题赛的评审标准已公开，重点看举证完整度与讨论质量，不鼓励投机式的带节奏行为，欢迎各位在规则范围内尽情发挥。</p>
+          <span class="meta">11 月 27 日 · 官方公告</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 安全提示 -->
+  <section aria-labelledby="safeTitle" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="safeTitle" class="sr-only">内容安全提示</h2>
+      <div class="notice">
+        <span aria-hidden="true" style="font-size:1.3rem;line-height:1.2">⚠️</span>
+        <p><strong>理性吃瓜提示：</strong>本页所有游玩内容均为虚构设定的互动游戏素材，不对应任何真实人物与事件。请在游戏中保持友善，不传播未经证实的信息，不涉及他人隐私与名誉，把乐趣留在牌桌上。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">FAQ 常见问题</span>
+        <h2 id="faqTitle">关于吃瓜黑料游戏的常见疑问</h2>
+        <p>整理自社区高频提问，点击问题即可展开查看解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">吃瓜黑料游戏需要准备道具吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">大多数变体都不需要实体道具，游戏内的线索卡与计时器可以直接在线使用。若玩线下版本，用普通纸卡手写线索即可，道具越简单，注意力越集中在推理本身。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手应该从哪一款开始？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议从瓜友茶话会或瓜事连连起步，这两款节奏轻、规则短，一局就能熟悉“查看线索—表达观点—公开判定”的基本流程，再逐步过渡到推理与对撞类玩法。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一局大约需要多长时间？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">轻量社交变体大约 5 至 8 分钟，推理类通常在 15 至 25 分钟之间，阵营对撞类因讨论深度不同，可能延长到 30 分钟左右，主持人可自行设定发言时限。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">多人对局人数有上限吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">常规变体建议 4 至 8 人参与体验最佳。人数超过 8 人时，可拆分为多个小组并行，或由主持人为非发言玩家分配旁观点评角色，保持整体节奏稳定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到观点分歧该如何处理？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">回到规则与证据本身来判断，把分歧写下来作为下一局的重点讨论项。游戏的意义在于训练判断，而不是分出高下，保持对他人表达的尊重始终放在第一位。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>吃瓜黑料游戏</h4>
+        <p style="font-size:.9rem;margin:0 0 .8rem">专注吃瓜黑料游戏的玩法整理、规则说明与社区交流，坚持把热闹讲得清楚、把规则讲得明白。</p>
+        <p style="font-size:.85rem;margin:0;color:#9c95bd">当前版本：2026 冬季版 · 更新于 2026-12-03</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hot">热门吃瓜</a></li>
+          <li><a href="#games">游戏合集</a></li>
+          <li><a href="#howto">玩法解析</a></li>
+          <li><a href="#insight">深度观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区与帮助</h4>
+        <ul>
+          <li><a href="#community">社区动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><button class="act" id="copyLink" style="margin-top:.2rem">🔗 复制本页链接</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与守则</h4>
+        <ul>
+          <li>尊重当事人隐私</li>
+          <li>不传播未经核实信息</li>
+          <li>友善讨论、理性表达</li>
+          <li>游戏素材均为虚构设定</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 吃瓜黑料游戏 · 保留所有权利</span>
+      <span>本站内容仅用于互动游戏体验与玩法交流</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞与收藏状态变化 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var num = likeBtn.querySelector('.num');
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(num){
+        var v = parseInt(num.textContent, 10) || 0;
+        num.textContent = liked ? v + 1 : Math.max(0, v - 1);
+      }
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('[data-save]');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '✅ 已收藏' : '🔖 收藏';
+      showToast(saved ? '已加入收藏，可在个人列表中查看' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('gameSearch');
+  var chipWrap = document.querySelector('.chips');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#gameGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var name = (card.getAttribute('data-name') || card.textContent || '').toLowerCase();
+      var okTag = (activeTag === '全部') || (tag === activeTag);
+      var okKw = (!kw) || name.indexOf(kw) > -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = '当前显示 ' + visible + ' 个玩法条目' + (activeTag === '全部' ? '（全部分类）' : '（' + activeTag + '分类）') + (kw ? '，关键词“' + searchInput.value.trim() + '”' : '') + '。';
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chipWrap.addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    Array.prototype.forEach.call(chipWrap.querySelectorAll('.chip'), function(c){
+      c.classList.toggle('active', c === chip);
+    });
+    activeTag = chip.getAttribute('data-filter') || '全部';
+    applyFilter();
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function checkScroll(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', checkScroll, { passive:true });
+  checkScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
